@@ -1,6 +1,20 @@
-# Streaming LLM post-training for physical control
+# Learning to Change Its Mind: Post-Training LLMs for Bidirectional Streaming Robot Control
 
-Reproduction code for *When Physical Success Misleads: What Post-Training Must See in Streaming LLMs for Physical AI*. The release contains the experiment implementations and the inputs needed to repeat the reported comparisons. It excludes the manuscript, weights and original result logs.
+[![CI](https://github.com/mikamikasuki/StreamingLLM-post-training/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mikamikasuki/StreamingLLM-post-training/actions/workflows/ci.yml)
+
+This repository contains the code and experimental inputs for *Learning to Change Its Mind: Post-Training LLMs for Bidirectional Streaming Robot Control*. We post-train Qwen3 models to decide whether to continue, interrupt, revise, or commit a command as new messages arrive while a simulated robot is moving.
+
+This work was inspired by [OpenAI’s Skydive](https://openai.com/index/meet-skydive/) and [Google’s Gemini Robotics-ER 2 Streaming Preview](https://ai.google.dev/gemini-api/docs/robotics-streaming). **To our knowledge, this is the first study to post-train LLMs for bidirectional streaming robot control** in which the model itself decides when to interrupt, revise, and commit an in-progress command under real-time physical constraints.
+
+## Quick checks
+
+Run the protocol, scoring and input-integrity tests with Python 3.12 and no model downloads.
+
+~~~bash
+python -m unittest discover -s tests -v
+~~~
+
+[GitHub Actions](https://github.com/mikamikasuki/StreamingLLM-post-training/actions/workflows/ci.yml) also rebuilds the development grid and replays the training sampler on CPU. The checks cover data integrity and evaluation logic. GPU training and wall-clock measurements are separate experiments.
 
 ## Environment
 

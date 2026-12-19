@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Protocol, scoring and inputs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m compileall -q .
+      - run: python -m unittest discover -s tests -v
+
+  replay:
+    name: CPU reproduction
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: .:sim:workshop:workshop/cost:explore13
+      MUJOCO_GL: disable
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install only the simulator dependencies needed for replay
+        run: grep -E '^(numpy|scipy|mujoco)==' requirements.txt > /tmp/replay.txt && python -m pip install -r /tmp/replay.txt
+      - name: Rebuild the development grid
+        run: python explore13/devgrid.py
+      - name: Check post-edit commit coverage
+        run: |
+          python workshop/replay_rows.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("out/coverage/trace.json").read_text())
+          for recipe, expected in {"B": 4, "D": 12}.items():
+              counts = data[recipe]["counts"]
+              actual = counts["witnessed/label/COMMIT"], counts["rows"]
+              assert actual == (expected, 4096), (recipe, actual)
+          PY
