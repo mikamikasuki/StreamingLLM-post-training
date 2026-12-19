@@ -1,10 +1,10 @@
-# Learning to Change Its Mind: Post-Training LLMs for Bidirectional Streaming Robot Control
+# RUAFlow: Post-Training LLMs for Full-Duplex Streaming Robot Control
 
 [![CI](https://github.com/mikamikasuki/StreamingLLM-post-training/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mikamikasuki/StreamingLLM-post-training/actions/workflows/ci.yml)
 
-This repository contains the code and experimental inputs for *Learning to Change Its Mind: Post-Training LLMs for Bidirectional Streaming Robot Control*. We post-train Qwen3 models to decide whether to continue, interrupt, revise, or commit a command as new messages arrive while a simulated robot is moving.
+This repository contains the code and experimental inputs for *RUAFlow: Post-Training LLMs for Full-Duplex Streaming Robot Control*. We post-train Qwen3 models to decide whether to continue, interrupt, revise, or commit a command as new messages arrive while a simulated robot is moving.
 
-This work was inspired by [OpenAI’s Skydive](https://openai.com/index/meet-skydive/) and [Google’s Gemini Robotics-ER 2 Streaming Preview](https://ai.google.dev/gemini-api/docs/robotics-streaming). **To our knowledge, this is the first study to post-train LLMs for bidirectional streaming robot control** in which the model itself decides when to interrupt, revise, and commit an in-progress command under real-time physical constraints.
+This work was inspired by [OpenAI’s Skydive](https://openai.com/index/meet-skydive/) and [Google’s Gemini Robotics-ER 2 Streaming Preview](https://ai.google.dev/gemini-api/docs/robotics-streaming). To our knowledge, **RUAFlow is the world’s first study of LLM post-training for full-duplex streaming robot control.** The model itself decides when to interrupt, revise, and commit a command while the robot moves and new messages arrive.
 
 ## Quick checks
 
