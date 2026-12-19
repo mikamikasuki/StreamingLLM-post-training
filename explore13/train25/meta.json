@@ -1,0 +1,84 @@
+[
+  [
+    {
+      "file": "explore13/train25/m0_0.jsonl.gz",
+      "sha": "ebc57c306fcb0bff5fec0c9e3245cb44942d6233326c6bcb2962645dd5de3533",
+      "labels": {
+        "6": 340,
+        "5": 200,
+        "3": 182,
+        "0": 198,
+        "4": 98,
+        "2": 4,
+        "1": 2
+      }
+    },
+    {
+      "file": "explore13/train25/m1_0.jsonl.gz",
+      "sha": "24966f7a96ab041b1b5f33282ce78f53387eba8259352107f66dde605cc81eeb",
+      "labels": {
+        "6": 276,
+        "5": 264,
+        "3": 182,
+        "0": 198,
+        "4": 98,
+        "2": 4,
+        "1": 2
+      }
+    }
+  ],
+  [
+    {
+      "file": "explore13/train25/m0_1.jsonl.gz",
+      "sha": "a8dd2de8136c8267f5c9d9f810ea62a481c3d1bcd5901dbf82e5b62fd0074cd1",
+      "labels": {
+        "6": 348,
+        "5": 204,
+        "3": 168,
+        "0": 194,
+        "4": 102,
+        "2": 8
+      }
+    },
+    {
+      "file": "explore13/train25/m1_1.jsonl.gz",
+      "sha": "f9cb9c8caef96ba341fbd3aa464a83b3feab21729f51e258ddb7df6b23c6cd95",
+      "labels": {
+        "6": 284,
+        "5": 268,
+        "3": 168,
+        "0": 194,
+        "4": 102,
+        "2": 8
+      }
+    }
+  ],
+  [
+    {
+      "file": "explore13/train25/m0_2.jsonl.gz",
+      "sha": "1cbbc6cd648f69ec04bb6095a4db9ba8c02a4b83065b46f39d332905d3315468",
+      "labels": {
+        "6": 338,
+        "5": 206,
+        "3": 182,
+        "0": 180,
+        "4": 108,
+        "2": 4,
+        "1": 6
+      }
+    },
+    {
+      "file": "explore13/train25/m1_2.jsonl.gz",
+      "sha": "a98d0d5cdedeb68d34c61255b48f6791fd1a09ee272661cbfda7d84100b2f45e",
+      "labels": {
+        "6": 274,
+        "5": 270,
+        "3": 182,
+        "0": 180,
+        "4": 108,
+        "2": 4,
+        "1": 6
+      }
+    }
+  ]
+]

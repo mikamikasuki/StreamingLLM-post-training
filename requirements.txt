@@ -1,0 +1,11 @@
+numpy==2.3.5
+scipy==1.17.0
+mujoco==3.3.7
+robosuite==1.5.1
+
+torch>=2.7
+transformers>=4.56,<5
+peft>=0.16
+safetensors
+accelerate
+reportlab

@@ -1,0 +1,47 @@
+{
+  "deadline_ms": [
+    2250,
+    2500,
+    2750,
+    3000,
+    3250,
+    3500,
+    3750,
+    4000
+  ],
+  "extra": [
+    2600,
+    2700,
+    2850,
+    2950
+  ],
+  "controls": [
+    [
+      "O",
+      "OM",
+      "X",
+      "Y"
+    ],
+    [
+      "R",
+      "P",
+      "L",
+      "W"
+    ]
+  ],
+  "learned": [
+    [
+      "x25_neg",
+      "x25_dup",
+      "x25_repneg",
+      "x25_repdup"
+    ],
+    [
+      "x28_core",
+      "x28_rotate",
+      "x28_repcore",
+      "x28_reprotate"
+    ]
+  ],
+  "revisions": []
+}

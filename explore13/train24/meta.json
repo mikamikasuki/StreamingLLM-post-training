@@ -1,0 +1,41 @@
+[
+  {
+    "file": "explore13/train24/v1_0.jsonl.gz",
+    "sha": "cb35471808d766b73b86a918a37d4cef91aad50bbb372a9f756f56141ad8d6f9",
+    "labels": {
+      "5": 64,
+      "6": 128,
+      "3": 128,
+      "0": 128,
+      "4": 64
+    },
+    "worlds": 64,
+    "steps": 2120
+  },
+  {
+    "file": "explore13/train24/v1_1.jsonl.gz",
+    "sha": "b8f277473a938a07bbcdc05fe2b7cff0cb414a5743daa02e0b97b43b56dd00d8",
+    "labels": {
+      "5": 64,
+      "6": 128,
+      "3": 128,
+      "0": 128,
+      "4": 64
+    },
+    "worlds": 64,
+    "steps": 2131
+  },
+  {
+    "file": "explore13/train24/v1_2.jsonl.gz",
+    "sha": "351ddd8df968ec26554d5a4450e16a3abcc1d9cc26a9f20e085b72644eea8bc7",
+    "labels": {
+      "5": 64,
+      "6": 128,
+      "3": 128,
+      "0": 128,
+      "4": 64
+    },
+    "worlds": 64,
+    "steps": 2128
+  }
+]

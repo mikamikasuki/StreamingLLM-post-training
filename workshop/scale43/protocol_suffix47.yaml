@@ -1,0 +1,22 @@
+{
+  "order": [
+    "x20_nearfixed",
+    "x20rep_nearfixed",
+    "x20_nearproj",
+    "OM"
+  ],
+  "suffix_ids": [
+    14172,
+    3252,
+    746,
+    11123,
+    2198,
+    5631,
+    9438,
+    788,
+    16,
+    92
+  ],
+  "syntax": "Verified directly on the server using the evaluation tokenizer. All four compact commands are 16 tokens. Only zero-based index 4 varies (15,16,17,18). The first learned EMIT restores position 5. Positions 6..15 are identical fixed tool and command version syntax for all 12 ordered distinct edits. Require equal prefix and suffix and the same edited version. No automatic edit, resume, or submission.",
+  "question": "Does suffix retention improve strict same-version correction without reducing uninterrupted success at 2250 ms on new layouts?"
+}
